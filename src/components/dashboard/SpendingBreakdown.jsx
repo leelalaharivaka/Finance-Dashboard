@@ -34,7 +34,7 @@ export const SpendingBreakdown = () => {
             </div>
             <div style={{ width: '100%', height: 300 }}>
                 {chartData.length > 0 ? (
-                    <ResponsiveContainer>
+                    <ResponsiveContainer height="90%">
                         <PieChart>
                             <Pie
                                 data={chartData}
